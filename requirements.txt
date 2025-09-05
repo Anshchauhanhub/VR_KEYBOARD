@@ -1,0 +1,7 @@
+opencv-python
+pyautogui
+numpy
+pygame
+sounddevice
+scipy
+pynput
